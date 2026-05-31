@@ -1,1 +1,348 @@
-{ "tasks": [] }
+{
+  "tasks": [
+    {
+      "id": "task_demo_1",
+      "title": "Design hero section for landing page",
+      "description": "Create a compelling hero section with headline, subheadline, CTA button, and product screenshot.",
+      "importance": "important",
+      "urgency": "urgent",
+      "kanban": "in-progress",
+      "projectId": "proj_demo_1",
+      "milestoneId": "mile_demo_1",
+      "assignedTo": "developer",
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [
+        {
+          "id": "sub_1",
+          "title": "Write headline copy",
+          "done": true
+        },
+        {
+          "id": "sub_2",
+          "title": "Design layout",
+          "done": true
+        },
+        {
+          "id": "sub_3",
+          "title": "Implement responsive HTML/CSS",
+          "done": false
+        },
+        {
+          "id": "sub_4",
+          "title": "Add animations",
+          "done": false
+        }
+      ],
+      "blockedBy": [],
+      "estimatedMinutes": 180,
+      "actualMinutes": null,
+      "acceptanceCriteria": [
+        "Hero loads in under 2 seconds",
+        "CTA above the fold on mobile"
+      ],
+      "comments": [
+        {
+          "id": "cmt_demo_1",
+          "author": "me",
+          "content": "Focus on 'save time' messaging.",
+          "createdAt": "2026-05-13T17:14:05.280Z"
+        },
+        {
+          "id": "cmt_demo_2",
+          "author": "developer",
+          "content": "Copy done. Moving to responsive implementation.",
+          "createdAt": "2026-05-15T17:14:05.280Z"
+        }
+      ],
+      "tags": [
+        "design",
+        "frontend",
+        "demo"
+      ],
+      "notes": "",
+      "createdAt": "2026-05-09T17:14:05.280Z",
+      "updatedAt": "2026-05-16T11:14:05.280Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": "task_demo_2",
+      "title": "Set up email signup form with validation",
+      "description": "Add an email capture form to the landing page with validation and duplicate detection.",
+      "importance": "important",
+      "urgency": "not-urgent",
+      "kanban": "not-started",
+      "projectId": "proj_demo_1",
+      "milestoneId": "mile_demo_1",
+      "assignedTo": "developer",
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [],
+      "blockedBy": [
+        "task_demo_1"
+      ],
+      "estimatedMinutes": 120,
+      "actualMinutes": null,
+      "acceptanceCriteria": [
+        "Email validation on client and server",
+        "Duplicate detection"
+      ],
+      "comments": [],
+      "tags": [
+        "backend",
+        "forms",
+        "demo"
+      ],
+      "notes": "Consider a third-party form service.",
+      "createdAt": "2026-05-09T17:14:05.280Z",
+      "updatedAt": "2026-05-09T17:14:05.280Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": "task_demo_3",
+      "title": "Research competitor API pricing models",
+      "description": "Analyze how competitors price their API access. Look at rate limits, tiers, and developer experience.",
+      "importance": "not-important",
+      "urgency": "urgent",
+      "kanban": "in-progress",
+      "projectId": "proj_demo_2",
+      "milestoneId": "mile_demo_2",
+      "assignedTo": "researcher",
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [
+        {
+          "id": "sub_5",
+          "title": "Identify top 5 competitors",
+          "done": true
+        },
+        {
+          "id": "sub_6",
+          "title": "Document pricing tiers",
+          "done": false
+        }
+      ],
+      "blockedBy": [],
+      "estimatedMinutes": 90,
+      "actualMinutes": null,
+      "acceptanceCriteria": [
+        "Comparison table with 5+ competitors"
+      ],
+      "comments": [
+        {
+          "id": "cmt_demo_3",
+          "author": "researcher",
+          "content": "Found 7 competitors. Full analysis coming tomorrow.",
+          "createdAt": "2026-05-16T09:14:05.280Z"
+        }
+      ],
+      "tags": [
+        "research",
+        "pricing",
+        "demo"
+      ],
+      "notes": "",
+      "createdAt": "2026-05-11T17:14:05.280Z",
+      "updatedAt": "2026-05-16T09:14:05.280Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": "task_demo_4",
+      "title": "Design API authentication flow",
+      "description": "Design the OAuth2 authentication flow for the API.",
+      "importance": "important",
+      "urgency": "not-urgent",
+      "kanban": "not-started",
+      "projectId": "proj_demo_2",
+      "milestoneId": "mile_demo_2",
+      "assignedTo": null,
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [],
+      "blockedBy": [
+        "task_demo_3"
+      ],
+      "estimatedMinutes": 240,
+      "actualMinutes": null,
+      "acceptanceCriteria": [
+        "OAuth2 flow diagram",
+        "Token rotation strategy"
+      ],
+      "comments": [],
+      "tags": [
+        "security",
+        "architecture",
+        "demo"
+      ],
+      "notes": "Depends on competitor research.",
+      "createdAt": "2026-05-11T17:14:05.280Z",
+      "updatedAt": "2026-05-11T17:14:05.280Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": "task_demo_5",
+      "title": "Write launch announcement blog post",
+      "description": "Write a blog post announcing the product launch with screenshots and signup link.",
+      "importance": "important",
+      "urgency": "not-urgent",
+      "kanban": "not-started",
+      "projectId": "proj_demo_1",
+      "milestoneId": null,
+      "assignedTo": "marketer",
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [],
+      "blockedBy": [
+        "task_demo_1"
+      ],
+      "estimatedMinutes": 120,
+      "actualMinutes": null,
+      "acceptanceCriteria": [
+        "1000-1500 words",
+        "3+ screenshots",
+        "SEO optimized"
+      ],
+      "comments": [],
+      "tags": [
+        "content",
+        "launch",
+        "demo"
+      ],
+      "notes": "",
+      "createdAt": "2026-05-13T17:14:05.280Z",
+      "updatedAt": "2026-05-13T17:14:05.280Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": "task_demo_6",
+      "title": "Analyze content marketing strategy options",
+      "description": "Research and recommend a content strategy with effort estimates and expected ROI.",
+      "importance": "not-important",
+      "urgency": "not-urgent",
+      "kanban": "done",
+      "projectId": null,
+      "milestoneId": null,
+      "assignedTo": "business-analyst",
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [
+        {
+          "id": "sub_8",
+          "title": "Research channel options",
+          "done": true
+        },
+        {
+          "id": "sub_9",
+          "title": "Estimate effort",
+          "done": true
+        },
+        {
+          "id": "sub_10",
+          "title": "Create recommendation",
+          "done": true
+        }
+      ],
+      "blockedBy": [],
+      "estimatedMinutes": 90,
+      "actualMinutes": 75,
+      "acceptanceCriteria": [
+        "4+ channels compared",
+        "ROI estimates"
+      ],
+      "comments": [
+        {
+          "id": "cmt_demo_4",
+          "author": "business-analyst",
+          "content": "Recommending blog + Twitter combo. Newsletter after 500 subs.",
+          "createdAt": "2026-05-14T17:14:05.280Z"
+        }
+      ],
+      "tags": [
+        "strategy",
+        "content",
+        "demo"
+      ],
+      "notes": "Start with weekly blog posts + Twitter thread repurposing.",
+      "createdAt": "2026-05-06T17:14:05.280Z",
+      "updatedAt": "2026-05-14T17:14:05.280Z",
+      "dueDate": null,
+      "completedAt": "2026-05-14T17:14:05.280Z",
+      "deletedAt": null
+    },
+    {
+      "id": "task_demo_7",
+      "title": "Review and approve landing page design",
+      "description": "Review the developer's landing page implementation and provide feedback.",
+      "importance": "important",
+      "urgency": "urgent",
+      "kanban": "not-started",
+      "projectId": "proj_demo_1",
+      "milestoneId": "mile_demo_1",
+      "assignedTo": "me",
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [],
+      "blockedBy": [
+        "task_demo_1"
+      ],
+      "estimatedMinutes": 30,
+      "actualMinutes": null,
+      "acceptanceCriteria": [
+        "Design reviewed",
+        "Mobile verified",
+        "CTA approved"
+      ],
+      "comments": [],
+      "tags": [
+        "review",
+        "demo"
+      ],
+      "notes": "",
+      "createdAt": "2026-05-11T17:14:05.280Z",
+      "updatedAt": "2026-05-11T17:14:05.280Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    },
+    {
+      "id": "task_kaXTNLxIu5yf",
+      "title": "Add a referral program? Give users unique links for signup rewards.",
+      "description": "",
+      "importance": "not-important",
+      "urgency": "not-urgent",
+      "kanban": "not-started",
+      "projectId": null,
+      "milestoneId": null,
+      "assignedTo": null,
+      "collaborators": [],
+      "dailyActions": [],
+      "subtasks": [],
+      "blockedBy": [],
+      "estimatedMinutes": null,
+      "actualMinutes": null,
+      "acceptanceCriteria": [],
+      "fieldTaskIds": [],
+      "comments": [],
+      "tags": [
+        "growth",
+        "demo"
+      ],
+      "notes": "",
+      "createdAt": "2026-05-16T20:20:46.760Z",
+      "updatedAt": "2026-05-16T20:20:46.760Z",
+      "dueDate": null,
+      "completedAt": null,
+      "deletedAt": null
+    }
+  ]
+}

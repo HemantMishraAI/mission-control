@@ -1,1 +1,67 @@
-{ "events": [] }
+{
+  "events": [
+    {
+      "id": "evt_demo_1",
+      "type": "task_created",
+      "actor": "system",
+      "taskId": "task_demo_1",
+      "summary": "Task created: Design hero section",
+      "details": "Assigned to developer.",
+      "timestamp": "2026-05-09T17:14:05.280Z"
+    },
+    {
+      "id": "evt_demo_2",
+      "type": "task_delegated",
+      "actor": "system",
+      "taskId": "task_demo_1",
+      "summary": "Delegated to developer: Design hero section",
+      "details": "Assigned to developer.",
+      "timestamp": "2026-05-09T17:14:05.280Z"
+    },
+    {
+      "id": "evt_demo_3",
+      "type": "task_updated",
+      "actor": "developer",
+      "taskId": "task_demo_1",
+      "summary": "Started: Design hero section",
+      "details": "Copy subtasks completed.",
+      "timestamp": "2026-05-13T17:14:05.280Z"
+    },
+    {
+      "id": "evt_demo_4",
+      "type": "task_delegated",
+      "actor": "system",
+      "taskId": "task_demo_3",
+      "summary": "Delegated to researcher: API pricing research",
+      "details": "Assigned to researcher.",
+      "timestamp": "2026-05-11T17:14:05.280Z"
+    },
+    {
+      "id": "evt_demo_5",
+      "type": "task_completed",
+      "actor": "business-analyst",
+      "taskId": "task_demo_6",
+      "summary": "Completed: Content strategy analysis",
+      "details": "Marked as done by business-analyst.",
+      "timestamp": "2026-05-14T17:14:05.280Z"
+    },
+    {
+      "id": "evt_demo_6",
+      "type": "task_delegated",
+      "actor": "system",
+      "taskId": "task_demo_5",
+      "summary": "Delegated to marketer: Launch blog post",
+      "details": "Assigned to marketer.",
+      "timestamp": "2026-05-13T17:14:05.280Z"
+    },
+    {
+      "id": "evt_demo_7",
+      "type": "agent_checkin",
+      "actor": "researcher",
+      "taskId": "task_demo_3",
+      "summary": "Researcher: API pricing 50% done",
+      "details": "7 competitors found.",
+      "timestamp": "2026-05-16T09:14:05.280Z"
+    }
+  ]
+}

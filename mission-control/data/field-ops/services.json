@@ -1,1 +1,66 @@
-{ "services": [] }
+{
+  "services": [
+    {
+      "id": "twitter",
+      "name": "Twitter / X",
+      "mcpPackage": "@mbelinky/x-mcp-server",
+      "status": "disconnected",
+      "authType": "oauth2",
+      "credentialId": null,
+      "riskLevel": "medium",
+      "capabilities": [
+        "post-tweets",
+        "search",
+        "analytics",
+        "reply",
+        "delete"
+      ],
+      "allowedAgents": [],
+      "config": {},
+      "catalogId": "twitter",
+      "installedAt": "2026-05-13T17:14:05.280Z",
+      "lastUsed": null
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "mcpPackage": "mcp-linkedin",
+      "status": "disconnected",
+      "authType": "oauth2",
+      "credentialId": null,
+      "riskLevel": "medium",
+      "capabilities": [
+        "post-updates",
+        "company-pages",
+        "analytics",
+        "messaging"
+      ],
+      "allowedAgents": [],
+      "config": {},
+      "catalogId": "linkedin",
+      "installedAt": "2026-05-13T17:14:05.280Z",
+      "lastUsed": null
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "mcpPackage": "",
+      "status": "disconnected",
+      "authType": "oauth2",
+      "credentialId": null,
+      "riskLevel": "medium",
+      "capabilities": [
+        "post-to-subreddit",
+        "comment",
+        "reply",
+        "search",
+        "monitor-mentions"
+      ],
+      "allowedAgents": [],
+      "config": {},
+      "catalogId": "reddit",
+      "installedAt": "2026-05-13T17:14:05.280Z",
+      "lastUsed": null
+    }
+  ]
+}

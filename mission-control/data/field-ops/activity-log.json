@@ -1,1 +1,30 @@
-{ "events": [] }
+{
+  "events": [
+    {
+      "id": "fev_demo_1",
+      "type": "field_task_created",
+      "actor": "system",
+      "taskId": "ftask_demo_1",
+      "serviceId": "twitter",
+      "missionId": "fmission_demo_1",
+      "credentialId": null,
+      "metadata": null,
+      "summary": "Mission created: First Mission: Share Your Stack",
+      "details": "6 field tasks queued across X, LinkedIn, and Reddit",
+      "timestamp": "2026-05-14T17:14:05.280Z"
+    },
+    {
+      "id": "fev_demo_2",
+      "type": "field_task_created",
+      "actor": "system",
+      "taskId": "ftask_demo_1",
+      "serviceId": "twitter",
+      "missionId": "fmission_demo_1",
+      "credentialId": null,
+      "metadata": null,
+      "summary": "Task awaiting approval: Post on X — Discovery",
+      "details": "Connect X and approve to execute",
+      "timestamp": "2026-05-14T17:14:05.280Z"
+    }
+  ]
+}
